@@ -10,6 +10,7 @@ import com.altnoir.mia.init.MiaBlocks;
 import com.altnoir.mia.init.MiaItems;
 import com.altnoir.mia.init.MiaTags;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
@@ -19,6 +20,7 @@ import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import org.jetbrains.annotations.Nullable;
 
+import java.util.Comparator;
 import java.util.concurrent.CompletableFuture;
 
 public class MiaItemTagProvider extends ItemTagsProvider {
@@ -161,6 +163,8 @@ public class MiaItemTagProvider extends ItemTagsProvider {
                         });
         tag(MiaTags.Items.ARTIFACT_MODIFIERS_MATERIAL)
                 .replace(false)
-                .add(ArtifactSmithingRecipeBuilder.getMaterialTags().toArray(new Item[0]));
+                .add(ArtifactSmithingRecipeBuilder.getMaterialTags().stream()
+                        .sorted(Comparator.comparing(BuiltInRegistries.ITEM::getKey))
+                        .toArray(Item[]::new));
     }
 }

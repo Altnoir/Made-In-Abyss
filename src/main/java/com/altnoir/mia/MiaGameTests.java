@@ -1,11 +1,11 @@
 package com.altnoir.mia;
 
+import com.altnoir.abysslib.structure.CaveFloorSearch;
 import com.altnoir.mia.init.MiaBlocks;
 import com.altnoir.mia.init.MiaTags;
 import com.altnoir.mia.util.MiaUtil;
 import com.altnoir.mia.worldgen.biome.MiaBiomes;
 import com.altnoir.mia.worldgen.noise_setting.MiaNoiseGeneratorSettings;
-import com.altnoir.mia.worldgen.structure.CaveFloorSearch;
 import com.altnoir.mia.worldgen.structure.MiaJigsawStructure;
 import com.altnoir.mia.worldgen.structure.MiaStructureSets;
 import com.altnoir.mia.worldgen.structure.MiaStructures;

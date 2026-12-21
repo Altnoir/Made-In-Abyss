@@ -1,5 +1,6 @@
 package com.altnoir.mia.worldgen.structure;
 
+import com.altnoir.abysslib.structure.CaveFloorSearch;
 import com.altnoir.mia.init.worldgen.MiaStructureTypes;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.DataResult;

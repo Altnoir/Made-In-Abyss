@@ -20,6 +20,9 @@ version = mod_version + (dev && buildNumber != null ? "-${buildNumber}" : "")
 group = mod_group_id
 
 repositories {
+    mavenLocal {
+        content { includeModuleByRegex "com[.]altnoir", "abysslib-.*" }
+    }
 	maven { url = "https://api.modrinth.com/maven" } // Jade, Simple Bedrock Model
 	maven { url = "https://maven.terraformersmc.com/" } // EMI
 	maven { url = "https://maven.blamejared.com/" } // JEI, Patchouli

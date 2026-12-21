@@ -1,5 +1,6 @@
 package com.altnoir.mia.worldgen.structure;
 
+import com.altnoir.abysslib.structure.CaveFloorSearch;
 import com.altnoir.mia.init.MiaTags;
 import com.altnoir.mia.util.MiaUtil;
 import com.altnoir.mia.worldgen.structure.pools.*;
